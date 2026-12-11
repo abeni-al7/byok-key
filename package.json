@@ -36,7 +36,7 @@
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc -p tsconfig.json",
-    "test": "tsx --test tests/store.test.ts",
+    "test": "tsx --test tests/*.test.ts*",
     "prepare": "npm run build"
   },
   "peerDependencies": {
