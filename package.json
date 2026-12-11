@@ -1,0 +1,59 @@
+{
+  "name": "byok-key",
+  "version": "0.1.0",
+  "description": "Keep a visitor's own AI API key in the browser: tab or device storage, live updates across tabs, and a fetch guard that only lets the key go to the provider.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Abenezer Alebachew Endalew",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abeni-al7/byok-key.git"
+  },
+  "keywords": [
+    "byok",
+    "bring-your-own-key",
+    "api-key",
+    "gemini",
+    "react",
+    "browser"
+  ],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "import": "./dist/react.js"
+    }
+  },
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "tsx --test tests/store.test.ts",
+    "prepare": "npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
