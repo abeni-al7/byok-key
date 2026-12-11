@@ -99,3 +99,4 @@ export function looksLikeGeminiKey(key: string): boolean {
   return /^AIza[0-9A-Za-z_-]{35}$/.test(key.trim());
 }
 
+export { guardKey, KeyLeakError } from "./guard.js";
